@@ -1,5 +1,7 @@
 # n8n-nodes-kosa8
 
+**[kosa8](https://kosa8.com): Zero Trust cybersecurity infrastructure for AI agents.** Every agent sealed in its own microVM. Every action verified and recorded.
+
 This is an n8n community node for [kosa8 Cloud](https://kosa8.com). It lets your n8n workflows and AI agents run commands and move files in kosa8 Cloud sandboxes: sealed Linux microVMs you create, use and delete through the [kosa8 Cloud API](https://docs.kosa8.com/guides/cloud/).
 
 [n8n](https://n8n.io/) is a [fair-code licensed](https://docs.n8n.io/sustainable-use-license/) workflow automation platform.
@@ -134,7 +136,7 @@ Built with `@n8n/node-cli` and tested against n8n 2.48.4 on Node.js 22.
 
 ## Pricing
 
-kosa8 Cloud is a paid service; plans start at $29 a month. See <https://kosa8.com/pricing/>.
+New kosa8 accounts start on Starter: free, no card, with $10 of one-time kosa8 Cloud usage; paid plans start at $29 a month. See <https://kosa8.com/pricing/>.
 
 ## Resources
 
