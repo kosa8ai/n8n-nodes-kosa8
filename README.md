@@ -136,7 +136,7 @@ Built with `@n8n/node-cli` and tested against n8n 2.48.4 on Node.js 22.
 
 ## Pricing
 
-New kosa8 accounts start on Starter: free, no card, with $10 of one-time kosa8 Cloud usage; paid plans start at $29 a month. See <https://kosa8.com/pricing/>.
+New kosa8 accounts start on Starter: free, no card; <https://kosa8.com/pricing/> lists what it includes. Paid plans start at $29 a month.
 
 ## Resources
 
