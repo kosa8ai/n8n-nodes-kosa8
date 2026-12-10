@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.2.1 - 2026-12-09
+
+- README: Zero Trust tagline and current pricing (Starter free, no card). No node changes.
+
 ## 0.2.0 - 2026-11-25
 
 - **Code** resource, **Run** operation: Python, JavaScript or Bash in a fresh microVM deleted after the run, with kosa8 secrets brokered (never inside the microVM), no internet unless listed, the item as `KOSA8_INPUT` and printed JSON parsed into `json`.
